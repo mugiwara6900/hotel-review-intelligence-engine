@@ -1,0 +1,11 @@
+# Hotel Review Intelligence Engine — pinned deps
+pandas==2.3.3
+numpy==2.3.5
+scipy==1.16.3
+scikit-learn==1.8.0
+sentence-transformers==3.3.1
+pyarrow==18.1.0
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+requests==2.32.3
+tqdm==4.67.1

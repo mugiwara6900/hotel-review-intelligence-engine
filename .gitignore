@@ -1,0 +1,25 @@
+# python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# node / frontend
+node_modules/
+frontend/dist/
+
+# os
+.DS_Store
+
+# raw competition data — not redistributed (place your own in data/raw/ and run the pipeline)
+data/raw/*.json
+
+# derived artifacts embed review text / are large — regenerate via pipeline.
+# keep only the safe, showcase-worthy outputs (metrics + schema output).
+data/artifacts/*
+!data/artifacts/eval.json
+!data/artifacts/meta.json
+!data/artifacts/recommendations.json
+
+# local editor/agent config (machine-specific paths)
+.claude/
